@@ -1,0 +1,192 @@
+{
+ "contracts": 510,
+ "passages": 39997,
+ "characters": 26807133,
+ "embed_seconds": 1361,
+ "vectors_mb": 61.4,
+ "test_contracts": 102,
+ "search": {
+  "words": {
+   "hit_at_1": 0.42,
+   "hit_at_3": 0.613,
+   "hit_at_5": 0.705,
+   "hit_at_10": 0.803,
+   "n": 1040
+  },
+  "meaning": {
+   "hit_at_1": 0.323,
+   "hit_at_3": 0.489,
+   "hit_at_5": 0.575,
+   "hit_at_10": 0.7,
+   "n": 1040
+  },
+  "both": {
+   "hit_at_1": 0.423,
+   "hit_at_3": 0.603,
+   "hit_at_5": 0.689,
+   "hit_at_10": 0.793,
+   "n": 1040
+  }
+ },
+ "by_clause_hit_at_5": {
+  "expiration date": [
+   0.92,
+   78
+  ],
+  "governing law": [
+   0.9,
+   83
+  ],
+  "warranty duration": [
+   0.7,
+   10
+  ],
+  "insurance": [
+   0.97,
+   32
+  ],
+  "agreement date": [
+   0.25,
+   93
+  ],
+  "effective date": [
+   0.54,
+   70
+  ],
+  "renewal term": [
+   1.0,
+   26
+  ],
+  "notice period to terminate renewal": [
+   0.88,
+   16
+  ],
+  "termination for convenience": [
+   1.0,
+   29
+  ],
+  "cap on liability": [
+   0.82,
+   44
+  ],
+  "non-compete": [
+   0.7,
+   23
+  ],
+  "exclusivity": [
+   0.39,
+   33
+  ],
+  "competitive restriction exception": [
+   0.5,
+   16
+  ],
+  "no-solicit of employees": [
+   0.8,
+   10
+  ],
+  "change of control": [
+   0.92,
+   26
+  ],
+  "anti-assignment": [
+   0.9,
+   72
+  ],
+  "revenue/profit sharing": [
+   0.29,
+   35
+  ],
+  "minimum commitment": [
+   0.56,
+   32
+  ],
+  "ip ownership assignment": [
+   0.57,
+   23
+  ],
+  "license grant": [
+   0.7,
+   50
+  ],
+  "non-transferable license": [
+   0.77,
+   22
+  ],
+  "affiliate license-licensee": [
+   0.92,
+   12
+  ],
+  "audit rights": [
+   0.76,
+   38
+  ],
+  "uncapped liability": [
+   1.0,
+   13
+  ],
+  "liquidated damages": [
+   0.57,
+   14
+  ],
+  "covenant not to sue": [
+   0.42,
+   24
+  ],
+  "joint ip ownership": [
+   0.71,
+   7
+  ],
+  "irrevocable or perpetual license": [
+   0.85,
+   13
+  ],
+  "post-termination services": [
+   0.62,
+   29
+  ],
+  "volume restriction": [
+   0.24,
+   17
+  ],
+  "rofr/rofo/rofn": [
+   0.71,
+   17
+  ],
+  "affiliate license-licensor": [
+   0.5,
+   6
+  ],
+  "third party beneficiary": [
+   0.67,
+   6
+  ],
+  "most favored nation": [
+   0.33,
+   3
+  ],
+  "no-solicit of customers": [
+   0.43,
+   7
+  ],
+  "unlimited/all-you-can-eat-license": [
+   0.67,
+   3
+  ],
+  "non-disparagement": [
+   0.57,
+   7
+  ],
+  "source code escrow": [
+   1.0,
+   1
+  ]
+ },
+ "permissions": {
+  "questions": 820,
+  "empty_when_filtered_after": 506,
+  "mean_results_after": 0.5,
+  "mean_results_inside": 10.0,
+  "foreign_share_without_filter": 0.95
+ }
+}
