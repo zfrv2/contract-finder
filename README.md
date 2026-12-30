@@ -48,4 +48,4 @@ The questions are the standard descriptions from the data set. Real people ask i
 ## What this is
 A demonstration by Zafer Yorgancı, built with the help of AI coding tools. It is not client work and has not run in production.
 
-Data: CUAD v1, The Atticus Project, CC BY 4.0. It is not part of this repository.
+Data: CUAD v1, The Atticus Project, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The contracts are not part of this repository. `results_answers.json` holds short quotes from four of them.
